@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>vhj1995 — Open-Source Windows Utilities &amp; Downloads</title>
+  <meta name="description" content="Modern, lightweight, zero-telemetry open-source Windows desktop utilities by vhj1995. Download WinX Cleanup Free, Instant Download Manager Free, Ryzen CCD Priority Utility, TempClean++, and LAN Network Share." />
+  <meta property="og:title" content="vhj1995 — Open-Source Windows Utilities" />
+  <meta property="og:description" content="Sleek, fast, privacy-first Windows tools with direct GitHub releases. Built with C# (.NET 8), WinUI 3, WPF, Rust, and Tauri." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vhj1995.github.io/" />
+  <meta name="theme-color" content="#f4f7fc" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="vhj1995 Home">
+        <span class="brand-mark">
+          <img src="assets/icons/avatar.jpg" alt="vhj1995 avatar" class="brand-avatar" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">vhj1995</span>
+          <span class="brand-sub">Software Hub</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#projects">Projects</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#principles">Philosophy</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cmd-trigger" id="cmdTrigger" type="button" aria-label="Quick search (Ctrl+K)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="cmd-label">Search…</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <a href="https://github.com/vhj1995" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm nav-gh">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.08 11.08 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open-Source Windows Utilities</span>
+            <span class="pill-divider">·</span>
+            <span class="mono" id="syncBadgeText">Live Releases</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            Sleek Windows tools.<br />
+            <span class="gradient-text">Zero bloat. Zero telemetry.</span>
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            A curated hub of fast, modern desktop software built with C# (.NET 8), WinUI 3, WPF, Rust, and Tauri. Direct official downloads, always free on GitHub.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#downloads" class="btn btn-glass btn-lg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Direct Downloads</span>
+            </a>
+          </div>
+
+          <div class="stats-strip reveal" aria-label="Profile statistics">
+            <div class="stat-item">
+              <span class="stat-value" id="statProjects">5</span>
+              <span class="stat-label">Open-Source Apps</span>
+            </div>
+            <div class="stat-sep" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-value" id="statDownloads">2,108</span>
+              <span class="stat-label">Total Downloads</span>
+            </div>
+            <div class="stat-sep" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-value" id="statStars">7</span>
+              <span class="stat-label">GitHub Stars</span>
+            </div>
+            <div class="stat-sep" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-value">100%</span>
+              <span class="stat-label">Free &amp; Private</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive App Showcase Stage -->
+        <div class="hero-stage reveal">
+          <div class="stage-glow" aria-hidden="true"></div>
+          <div class="stage-window glass-panel">
+            <div class="stage-chrome">
+              <div class="stage-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="stage-tabs" role="tablist" aria-label="Featured app preview">
+                <button class="stage-tab active" type="button" role="tab" aria-selected="true" data-preview="winx">
+                  <img src="assets/icons/winx-cleanup.png" alt="" />
+                  <span>WinX Cleanup</span>
+                </button>
+                <button class="stage-tab" type="button" role="tab" aria-selected="false" data-preview="idm">
+                  <img src="assets/icons/instant-dm.png" alt="" />
+                  <span>Instant DM</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="stage-viewport">
+              <img
+                src="assets/screenshots/winx-cleaner-light.png"
+                alt="WinX Cleanup Free Liquid Glass Light interface"
+                class="stage-img active"
+                data-preview-img="winx"
+              />
+              <img
+                src="assets/screenshots/idm-liquid-glass.png"
+                alt="Instant Download Manager Free Liquid Glass interface"
+                class="stage-img"
+                data-preview-img="idm"
+              />
+            </div>
+
+            <div class="stage-footer">
+              <div class="stage-meta" id="stageMeta">
+                <span class="stage-app-name">WinX Cleanup Free</span>
+                <span class="stage-app-ver mono">v1.1.1 · Portable EXE · 84.8 MB</span>
+              </div>
+              <button class="btn btn-sm btn-primary" id="stageActionBtn" type="button">
+                <span>Inspect</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Highlight strip beneath showcase (zero overlap) -->
+          <div class="stage-chip-row">
+            <button type="button" class="stage-chip glass-panel" data-open-modal="ryzen-ccd-priority-utility">
+              <img src="assets/icons/ryzen-ccd.svg" alt="Ryzen CCD Priority Utility icon" />
+              <div>
+                <strong>Ryzen CCD Priority</strong>
+                <span>3D V-Cache Ready</span>
+              </div>
+            </button>
+            <button type="button" class="stage-chip glass-panel" data-open-modal="tempclean-">
+              <img src="assets/icons/tempclean-hd.svg" alt="TempClean++ icon" />
+              <div>
+                <strong>TempClean++</strong>
+                <span class="mono">2,019+ Downloads</span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Directory -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Project Directory</span>
+            <h2 class="section-title">Software &amp; Utilities</h2>
+            <p class="section-desc">Every project is open-source, actively maintained on GitHub, and designed for modern Windows 10 &amp; 11 desktops.</p>
+          </div>
+          <a href="https://github.com/vhj1995?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            <span>All Repositories</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+        </div>
+
+        <!-- Toolbar -->
+        <div class="toolbar glass-panel">
+          <div class="filter-pills" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-pill active" type="button" data-filter="all">All <span class="count-chip" id="countAll">5</span></button>
+            <button class="filter-pill" type="button" data-filter="system">System &amp; Cleanup</button>
+            <button class="filter-pill" type="button" data-filter="network">Downloads &amp; Network</button>
+            <button class="filter-pill" type="button" data-filter="hardware">Hardware &amp; CPU</button>
+          </div>
+
+          <div class="toolbar-right">
+            <label class="search-box" aria-label="Filter projects">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="search" id="searchInput" placeholder="Filter apps, tech, tags…" autocomplete="off" />
+            </label>
+
+            <label class="select-wrap" aria-label="Sort projects">
+              <select id="sortSelect">
+                <option value="featured">Featured</option>
+                <option value="downloads">Most Downloaded</option>
+                <option value="updated">Recently Updated</option>
+                <option value="name">Name (A–Z)</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="projects-grid" id="projectsGrid" aria-live="polite">
+          <!-- Rendered by app.js -->
+        </div>
+
+        <div class="empty-state hidden" id="emptyState">
+          <p>No projects matched your search.</p>
+          <button class="btn btn-ghost btn-sm" id="resetFiltersBtn" type="button">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Downloads Matrix -->
+    <section class="section" id="downloads">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Quick Releases</span>
+            <h2 class="section-title">Direct Downloads</h2>
+            <p class="section-desc">Grab the latest Windows binaries, portable ZIPs, browser extensions, and checksums straight from GitHub Releases.</p>
+          </div>
+        </div>
+
+        <div class="downloads-card glass-panel">
+          <div class="downloads-table-wrap">
+            <table class="downloads-table">
+              <thead>
+                <tr>
+                  <th>Application</th>
+                  <th>Package</th>
+                  <th>Format</th>
+                  <th>Version</th>
+                  <th>Size</th>
+                  <th>Downloads</th>
+                  <th class="align-right">Action</th>
+                </tr>
+              </thead>
+              <tbody id="downloadsTableBody">
+                <!-- Rendered by app.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy / Why These Apps -->
+    <section class="section" id="principles">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Built Different</span>
+            <h2 class="section-title">Design Principles</h2>
+          </div>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-card glass-panel spotlight">
+            <div class="principle-icon p-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>Zero Telemetry &amp; Safe Defaults</h3>
+            <p>No tracking, no accounts, no ads, and no sneaky background services. Operations are dry-run friendly with automatic <code>.reg</code> backups and hard-coded OS safety guards.</p>
+          </article>
+
+          <article class="principle-card glass-panel spotlight">
+            <div class="principle-icon p-violet">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3>Native Speed &amp; Liquid Glass UI</h3>
+            <p>Engineered natively with WinUI 3, WPF, .NET 8, and Rust/Tauri for low memory overhead, snappy startup, crisp Mica/Acrylic backdrops, and adaptive Light &amp; Dark themes.</p>
+          </article>
+
+          <article class="principle-card glass-panel spotlight">
+            <div class="principle-icon p-cyan">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Transparent Open Source</h3>
+            <p>Every tool is built publicly on GitHub with inspectable source code, automated release pipelines, and checksums so you always know exactly what runs on your PC.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/icons/avatar.jpg" alt="vhj1995" class="footer-avatar" />
+        <div>
+          <div class="footer-name">vhj1995</div>
+          <div class="footer-note">Open-source Windows software · Hosted on GitHub Pages</div>
+        </div>
+      </div>
+
+      <div class="footer-links" id="footerRepoLinks">
+        <!-- Populated by app.js -->
+      </div>
+
+      <div class="footer-status">
+        <span class="sync-indicator" id="syncStatus">
+          <span class="sync-dot"></span>
+          <span id="syncStatusText">Ready</span>
+        </span>
+        <span class="footer-copy">© <span id="year">2026</span> vhj1995</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop hidden" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-shell glass-panel">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <div class="modal-body" id="modalBody">
+        <!-- Dynamically injected -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Ctrl+K Command Palette -->
+  <div class="palette-backdrop hidden" id="cmdPalette" role="dialog" aria-modal="true" aria-label="Quick command palette">
+    <div class="palette-shell glass-panel">
+      <div class="palette-input-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="paletteInput" placeholder="Jump to a project, download, or GitHub link…" autocomplete="off" />
+        <kbd>ESC</kbd>
+      </div>
+      <div class="palette-list" id="paletteList">
+        <!-- Dynamically injected -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
