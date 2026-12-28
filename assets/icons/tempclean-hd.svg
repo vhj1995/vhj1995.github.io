@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="16" x2="236" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="52%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="128" y1="12" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="handle" x1="186" y1="54" x2="112" y2="146" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#BFDBFE"/>
+    </linearGradient>
+    <linearGradient id="bristles" x1="108" y1="118" x2="64" y2="204" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="55%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <filter id="shadow" x="34" y="34" width="188" height="196" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="56" fill="url(#bg)"/>
+  <rect x="14" y="14" width="228" height="228" rx="54" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3"/>
+  <path d="M12 68C12 37.0721 37.0721 12 68 12H188C218.928 12 244 37.0721 244 68V114C202 128 158 134 128 134C98 134 54 128 12 114V68Z" fill="url(#gloss)"/>
+  <g filter="url(#shadow)">
+    <!-- Handle -->
+    <path d="M174.5 52.5C182.8 45.8 195.2 49.6 198.2 59.8C199.6 64.6 198.3 69.8 194.8 73.4L154.5 113.5L133.5 92.5L174.5 52.5Z" fill="url(#handle)"/>
+    <!-- Brush collar / ferrule -->
+    <path d="M111 85.5C119.5 77 133.2 77 141.7 85.5L168.5 112.3C177 120.8 177 134.5 168.5 143L159.5 152L102 94.5L111 85.5Z" fill="#EFF6FF"/>
+    <path d="M104 97.5L156.5 150L148 158.5L95.5 106L104 97.5Z" fill="#93C5FD"/>
+    <!-- Golden bristles -->
+    <path d="M97 109L145 157C134 176 113 196 86 206C82.4 207.3 78.6 204.4 79.2 200.6L81.5 186L66.5 194.2C62.5 196.4 58.1 192.6 59.8 188.4L67.8 168.8L52.8 173.4C48.8 174.6 45.5 170.4 47.6 166.8C60.5 145 77.2 126.2 97 109Z" fill="url(#bristles)"/>
+    <!-- Bristle lines -->
+    <path d="M110 129L79 167M124 143L94 185" stroke="#D97706" stroke-width="5" stroke-linecap="round" stroke-opacity="0.45"/>
+    <!-- Sparkle -->
+    <path d="M84 62L88.8 75.2L102 80L88.8 84.8L84 98L79.2 84.8L66 80L79.2 75.2L84 62Z" fill="#FEF08A"/>
+    <path d="M192 162L194.8 169.2L202 172L194.8 174.8L192 182L189.2 174.8L182 172L189.2 169.2L192 162Z" fill="#E0F2FE"/>
+  </g>
+</svg>
